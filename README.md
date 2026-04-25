@@ -1,16 +1,32 @@
-## Hi there 👋
+Hola, soy Jesús David Caldas Pertuz
 
-<!--
-**Jcaldas07/Jcaldas07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador en formación | Tecnólogo en Análisis y Desarrollo de Software (SENA)  
+Enfocado en desarrollo web con HTML, CSS, JavaScript, PHP y MySQL  
+Apasionado por la tecnología y el aprendizaje continuo
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tecnologías
+
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+
+---
+
+Proyecto destacado
+
+Tienda Web - Sabores del Sur
+Aplicación web para la gestión de productos, usuarios y pedidos.
+
+Ver proyecto:
+https://github.com/Jcaldas07/tienda-web
+
+---
+
+Contacto
+
+- Email: jesuskaldas07@gmail.com
+- Numero: 3013970385
